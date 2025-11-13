@@ -1,0 +1,21 @@
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# PyInstaller build
+dist/
+build/
+*.spec
+
+# Do NOT upload model
+model.pkl
+*.pkl
+
+# Browser extension cache
+*.crx
+
+# OS junk
+Thumbs.db
+.DS_Store

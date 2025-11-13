@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Phish Guard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="pg-card">
+    <header class="pg-header">
+      <div class="pg-brand">
+        <svg class="pg-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C7 2 3.6 5.6 3.6 9.6c0 3.2 2.1 6.1 5 7.1L12 22l3.4-5.3c2.9-1 5-3.9 5-7.1C20.4 5.6 17 2 12 2z"/></svg>
+        <div>
+          <div class="pg-title">Phish Guard</div>
+          <div class="pg-sub">Local phishing detector</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="pg-body">
+      <div class="field">
+        <label class="label">URL</label>
+        <div id="url" class="url">Loading...</div>
+      </div>
+
+      <div class="field verdict-row">
+        <div id="result" class="verdict neutral">—</div>
+        <button id="checkBtn" class="btn primary">Check</button>
+      </div>
+
+      <div class="field">
+        <div class="prob-wrap">
+          <div class="prob-label">Probability (phishing)</div>
+          <div class="prob-bar" aria-hidden="true">
+            <div id="probBar" class="prob-fill" style="width:0%"></div>
+          </div>
+          <div id="probText" class="prob-text">0%</div>
+        </div>
+      </div>
+
+      <div id="details" class="details">Demo: runs local API at <code>http://127.0.0.1:5000</code></div>
+    </main>
+
+    <footer class="pg-footer">
+      <small>Tip: open a normal page tab (not chrome://) then press Check.</small>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

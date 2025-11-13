@@ -1,0 +1,11 @@
+url,label
+https://google.com,legit
+http://example.com,legit
+https://login.microsoft.com,legit
+http://accounts-google.secure-login.ru,phish
+http://free-vbucks.gift,phish
+https://paypal.com.login.verify.example.org,phish
+http://trusted-site.org/info,legit
+http://secure-bank-login.xyz,phish
+https://github.com,legit
+http://login-facebook.verify-user.com,phish
